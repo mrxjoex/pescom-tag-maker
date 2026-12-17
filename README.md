@@ -1,4 +1,4 @@
-# PESCOM Tag Maker
+# Tag Maker
 
 Turns the Tag Master Template Excel into print-ready part tags (80 × 50 mm) and QR stickers (25 × 29.5 mm) as a PDF.
 
